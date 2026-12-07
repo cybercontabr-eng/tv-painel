@@ -1,0 +1,1 @@
+{"name": "tv-painel", "version": "1.0.0", "description": "Abre o painel da TV direto no TizenBrew.", "packageType": "mods", "appName": "Painel", "websiteURL": "https://tv-painel-casa.web.app", "main": "mod.js"}
